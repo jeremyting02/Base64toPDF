@@ -13,7 +13,7 @@ The following command line arguments are taken:
 4) delete. Boolean. Optional. Defauls to false(0).
 5) num_copies. int. Optional. Defaults to 1.
 
-It is part of a family of libraries to handle api labels for iWMS Australisas WA implemntations:
+It is part of a family of libraries to handle api labels for iWMS Australasia's WA implemntations:
 * URLtoBase64. Save a label to a base64 encoded string (t_order_consignment label).
 * Base64toPDF. Decode a base64 encoded label and write it to file (.pdf)
 * PrintPDF. Print PDF.
