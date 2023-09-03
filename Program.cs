@@ -8,15 +8,12 @@ using System;
 using System.Data.SqlClient;
 using System.IO;
 
-namespace PrintBase64PDF
+namespace Base64toPDF
 {
     public class Program
     {
     /***
      * Print a PDF from a base64 encoded string, where the string is taken from t_order_consignment_label
-     * 
-     * 
-     * 
      */
         public static void Main(string[] args)
         {
