@@ -8,7 +8,7 @@ using System;
 using System.Data.SqlClient;
 using System.IO;
 
-namespace Base64toPDF
+namespace Base64toPDF_AP_MANIFEST
 {
     public class Program
     {
@@ -41,7 +41,7 @@ namespace Base64toPDF
             string str = "";
             using (SqlConnection connection = new SqlConnection(string.Format("Server={0};Database={1};User Id={2};Password={3};MultipleActiveResultSets=true;", (object)sqlServer, (object)sqlDatabase, (object)sqlUserID, (object)sqlPassword)))
             {
-                SqlCommand sqlCommand = new SqlCommand("SELECT output FROM t_order_consignment_label WITH (NOLOCK) WHERE con_label_id = @httpUID", connection);
+                SqlCommand sqlCommand = new SqlCommand("SELECT manifest_report FROM t_manifest_history WITH (NOLOCK) WHERE load_id = @httpUID", connection);
                 sqlCommand.Parameters.AddWithValue("@httpUID", (object)httpUID);
                 connection.Open();
                 try

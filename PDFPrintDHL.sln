@@ -5,8 +5,6 @@ VisualStudioVersion = 17.4.33103.184
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Base64toPDF", "Base64toPDF.csproj", "{FF803145-5A07-40DA-9D8E-4ED6197CEBEF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintPDF", "..\PrintPDF\PrintPDF.csproj", "{20742032-B481-4806-89BB-C80826B85ACD}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,10 +15,6 @@ Global
 		{FF803145-5A07-40DA-9D8E-4ED6197CEBEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FF803145-5A07-40DA-9D8E-4ED6197CEBEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FF803145-5A07-40DA-9D8E-4ED6197CEBEF}.Release|Any CPU.Build.0 = Release|Any CPU
-		{20742032-B481-4806-89BB-C80826B85ACD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{20742032-B481-4806-89BB-C80826B85ACD}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{20742032-B481-4806-89BB-C80826B85ACD}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{20742032-B481-4806-89BB-C80826B85ACD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
